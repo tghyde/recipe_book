@@ -2,6 +2,44 @@
   "version": 1,
   "recipes": [
     {
+      "id": "mx5fqft090hxi2",
+      "title": "Chicken & Rice",
+      "description": "Creamy, hearty, simple.",
+      "ingredients": [
+        "1 lb chicken thighs",
+        "2 cups chicken broth",
+        "1 cup rice",
+        "1 tbsp oil",
+        "1 tbsp butter",
+        "1/2 onion",
+        "1 large carrot",
+        "1 tsp salt",
+        "pepper to taste",
+        "1/2 sliced garlic",
+        "1/4 cup parmesean"
+      ],
+      "steps": [
+        "1 Tbsp butter, 1 Tbsp oil, chopped onion, grated or julienned carrots, and 0.5 tsp salt. Sauté, stirring occasionally for 5 minutes or until soft and golden.",
+        "Add trimmed, chopped chicken, another 0.5 tsp salt, and 1/2 tsp pepper. Sauté, stirring occasionally for 5 minutes.",
+        "Add 2 cups of chicken broth and 1 cups of rice and stir to combine. Cut the whole garlic head in half through the cloves and parallel to the base. Place garlic halves on top, cut-side down. Cover and cook on manual high pressure for 10 minutes, then quick-release remaining pressure.",
+        "Open the lid and stir in 0.25 cup parmesan with 0.17 cup chopped parsley. Serve with more cheese and garnish with parsley if desired."
+      ],
+      "notes": "",
+      "tags": [
+        "trevor",
+        "weeknight",
+        "instantpot"
+      ],
+      "photos": [
+        "photos/mx5fqft090hxi2/mx5frc70tcfsrq.jpg"
+      ],
+      "source": "https://natashaskitchen.com/instant-pot-chicken-and-rice/#recipe",
+      "createdAt": "2026-12-02T01:16:25.860Z",
+      "updatedAt": "2026-12-02T01:20:31.352Z",
+      "cookLog": [],
+      "wantToCook": false
+    },
+    {
       "id": "mwz4rm8wgjm35y",
       "title": "Focaccia",
       "description": "Delicious focaccia recipe we first tried on Thanksgiving. This recipe is for a 9 x 13 in. pan.",
