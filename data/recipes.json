@@ -36,7 +36,12 @@
       "source": "https://natashaskitchen.com/instant-pot-chicken-and-rice/#recipe",
       "createdAt": "2026-12-02T01:16:25.860Z",
       "updatedAt": "2026-12-02T01:20:31.352Z",
-      "cookLog": [],
+      "cookLog": [
+        {
+          "id": "mx5fvw9exppm9n",
+          "date": "2026-12-01"
+        }
+      ],
       "wantToCook": false
     },
     {
