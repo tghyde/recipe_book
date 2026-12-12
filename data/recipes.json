@@ -2,6 +2,39 @@
   "version": 1,
   "recipes": [
     {
+      "id": "crispy-prawns",
+      "title": "锅包肉",
+      "description": "Battered prawns tossed in a sticky sauce with shredded carrot.",
+      "ingredients": [
+        "400g prawns",
+        "Cornflour",
+        "1 egg",
+        "Rice vinegar, sugar, soy",
+        "Ketchup",
+        "Carrot, shredded",
+        "Spring onion"
+      ],
+      "steps": [
+        "Coat prawns in egg then cornflour, fry until crisp.",
+        "Simmer the sauce until glossy.",
+        "Toss prawns and carrot in the sauce, finish with spring onion."
+      ],
+      "notes": "Details made up for testing, edit me.",
+      "tags": [
+        "chinese",
+        "seafood",
+        "fried"
+      ],
+      "photos": [
+        "photos/crispy-prawns/1.jpg"
+      ],
+      "source": "",
+      "createdAt": "2026-06-05T01:47:48Z",
+      "updatedAt": "2026-12-12T19:08:07.995Z",
+      "cookLog": [],
+      "wantToCook": false
+    },
+    {
       "id": "mx5fqft090hxi2",
       "title": "Chicken & Rice",
       "description": "Creamy, hearty, simple.",
@@ -1098,38 +1131,6 @@
       "source": "",
       "createdAt": "2026-06-09T11:47:48Z",
       "updatedAt": "2026-06-09T11:47:48Z",
-      "cookLog": []
-    },
-    {
-      "id": "crispy-prawns",
-      "title": "Crispy sweet and sour prawns",
-      "description": "Battered prawns tossed in a sticky sauce with shredded carrot.",
-      "ingredients": [
-        "400g prawns",
-        "Cornflour",
-        "1 egg",
-        "Rice vinegar, sugar, soy",
-        "Ketchup",
-        "Carrot, shredded",
-        "Spring onion"
-      ],
-      "steps": [
-        "Coat prawns in egg then cornflour, fry until crisp.",
-        "Simmer the sauce until glossy.",
-        "Toss prawns and carrot in the sauce, finish with spring onion."
-      ],
-      "notes": "Details made up for testing, edit me.",
-      "tags": [
-        "chinese",
-        "seafood",
-        "fried"
-      ],
-      "photos": [
-        "photos/crispy-prawns/1.jpg"
-      ],
-      "source": "",
-      "createdAt": "2026-06-05T01:47:48Z",
-      "updatedAt": "2026-06-05T01:47:48Z",
       "cookLog": []
     },
     {
