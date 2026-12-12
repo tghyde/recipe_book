@@ -264,8 +264,14 @@
       "source": "https://cooking.nytimes.com/recipes/1016814-picadillo?unlocked_article_code=1.JlE.fVy1.RIhpSr_viLi4&smid=ck-recipe-iOS-share",
       "createdAt": "2026-07-03T16:47:48Z",
       "updatedAt": "2026-10-18T13:57:02.694Z",
-      "cookLog": [],
-      "sourceTitle": "NYT Cooking: picadillo"
+      "cookLog": [
+        {
+          "id": "mxkse8uj4wg717",
+          "date": "2026-12-04"
+        }
+      ],
+      "sourceTitle": "NYT Cooking: picadillo",
+      "wantToCook": false
     },
     {
       "id": "chicken-meatballs-kale",
