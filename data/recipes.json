@@ -1229,6 +1229,46 @@
       "createdAt": "2026-05-24T05:47:48Z",
       "updatedAt": "2026-05-24T05:47:48Z",
       "cookLog": []
+    },
+    {
+      "id": "miso-maple-chicken-sprouts",
+      "title": "Miso-Maple Sheet-Pan Chicken With Brussels Sprouts",
+      "description": "Chicken thighs and Brussels sprouts roasted in a sweet-savory miso, maple and cumin glaze, then charred under the broiler.",
+      "ingredients": [
+        "⅓ cup white miso",
+        "⅓ cup maple syrup",
+        "⅓ cup extra-virgin olive oil",
+        "1 tsp ground cumin",
+        "12 oz Brussels sprouts, trimmed and halved",
+        "2 lb boneless, skinless chicken thighs, cut into 1½-inch pieces and patted dry"
+      ],
+      "steps": [
+        "Heat the oven to 425°F and line a baking sheet with foil.",
+        "In a bowl big enough for the chicken and sprouts, whisk the miso, maple syrup, olive oil and cumin until smooth. Set aside a scant ¼ cup (about 3 tablespoons) for later. Toss the chicken and sprouts in the rest.",
+        "Spread everything on the baking sheet in a single layer and scrape over any marinade left in the bowl.",
+        "Bake 8 minutes. Take the pan out, dab the reserved marinade over the chicken and sprouts, and bake 4 minutes more.",
+        "Turn on the broiler and broil right underneath it for 1 to 2 minutes, until the chicken is cooked through and lightly charred. Serve warm."
+      ],
+      "notes": "Serves 4. The original uses 3 to 4 chicken breasts (about 2 lb); we use thighs.",
+      "tags": [
+        "chicken",
+        "weeknight",
+        "roast"
+      ],
+      "photos": [
+        "photos/miso-maple-chicken-sprouts/1.jpg"
+      ],
+      "source": "https://cooking.nytimes.com/recipes/1025873-miso-maple-sheet-pan-chicken-with-brussels-sprouts",
+      "sourceTitle": "NYT Cooking: Miso-Maple Sheet-Pan Chicken With Brussels Sprouts",
+      "createdAt": "2026-12-30T04:11:48.000Z",
+      "updatedAt": "2026-12-30T04:11:48.000Z",
+      "cookLog": [
+        {
+          "id": "miso-maple-chicken-sprouts-1",
+          "date": "2026-12-29"
+        }
+      ],
+      "wantToCook": false
     }
   ]
 }
